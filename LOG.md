@@ -363,3 +363,4 @@
 - **2026-11-28 16:42 UTC** — Programming is the art of telling another human what one wants the computer to do.
 - **2026-11-29 01:05 UTC** — Knowledge is power.
 - **2026-11-29 13:03 UTC** — Experience is the name everyone gives to their mistakes.
+- **2026-11-29 22:33 UTC** — Optimism is an occupational hazard of programming: feedback is the treatment.
