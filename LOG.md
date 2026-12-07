@@ -377,3 +377,4 @@
 - **2026-12-06 13:00 UTC** — The most disastrous thing that you can ever learn is your first programming language.
 - **2026-12-06 22:41 UTC** — Experience is the name everyone gives to their mistakes.
 - **2026-12-07 07:05 UTC** — Optimism is an occupational hazard of programming: feedback is the treatment.
+- **2026-12-07 21:32 UTC** — Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
