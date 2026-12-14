@@ -387,3 +387,4 @@
 - **2026-12-12 05:28 UTC** — In order to be irreplaceable, one must always be different.
 - **2026-12-12 23:49 UTC** — Simplicity is prerequisite for reliability.
 - **2026-12-13 12:26 UTC** — Optimism is an occupational hazard of programming: feedback is the treatment.
+- **2026-12-14 06:11 UTC** — Programming is the art of telling another human what one wants the computer to do.
