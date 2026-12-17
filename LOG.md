@@ -392,3 +392,4 @@
 - **2026-12-16 03:33 UTC** — In order to be irreplaceable, one must always be different.
 - **2026-12-16 15:10 UTC** — Fix the cause, not just the symptom.
 - **2026-12-16 22:57 UTC** — Optimism is an occupational hazard of programming: feedback is the treatment.
+- **2026-12-17 05:09 UTC** — The best error message is the one that never shows up.
