@@ -394,3 +394,4 @@
 - **2026-12-16 22:57 UTC** — Optimism is an occupational hazard of programming: feedback is the treatment.
 - **2026-12-17 05:09 UTC** — The best error message is the one that never shows up.
 - **2026-12-17 14:56 UTC** — Fix the cause, not just the symptom.
+- **2026-12-17 20:23 UTC** — First, solve the problem. Then, write the code.
