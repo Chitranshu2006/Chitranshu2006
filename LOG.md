@@ -395,3 +395,4 @@
 - **2026-12-17 05:09 UTC** — The best error message is the one that never shows up.
 - **2026-12-17 14:56 UTC** — Fix the cause, not just the symptom.
 - **2026-12-17 20:23 UTC** — First, solve the problem. Then, write the code.
+- **2026-12-18 04:37 UTC** — Programming is the art of telling another human what one wants the computer to do.
