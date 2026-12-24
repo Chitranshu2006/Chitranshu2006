@@ -417,3 +417,4 @@
 - **2026-12-24 00:01 UTC** — First, solve the problem. Then, write the code.
 - **2026-12-24 11:14 UTC** — In order to be irreplaceable, one must always be different.
 - **2026-12-24 18:28 UTC** — Programming is the art of telling another human what one wants the computer to do.
+- **2026-12-24 23:58 UTC** — Fix the cause, not just the symptom.
