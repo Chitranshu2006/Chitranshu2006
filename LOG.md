@@ -436,3 +436,4 @@
 - **2026-12-30 05:35 UTC** — Code never lies, comments sometimes do.
 - **2026-12-30 15:53 UTC** — Fix the cause, not just the symptom.
 - **2026-12-30 21:53 UTC** — In order to be irreplaceable, one must always be different.
+- **2026-12-31 05:36 UTC** — The best error message is the one that never shows up.
